@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer Love Story</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- MINI GAME SCREEN -->
+<div id="game-screen" class="screen">
+    <h1>Developer / Hacker Love Story</h1>
+    <h2>Connect 4: Team Bordeaux ❤️ vs Team Olive 💚</h2>
+    <canvas id="connect4"></canvas>
+    <button id="start-game-btn">Start Game</button>
+</div>
+
+<!-- LOADING SCREEN -->
+<div id="loading-screen" class="screen hidden">
+    <pre id="terminal-text"></pre>
+</div>
+
+<!-- PROPOSAL SCREEN -->
+<div id="proposal-screen" class="screen hidden">
+    <div id="floating-hearts"></div>
+    <h1>Can I be your boyfriend, Nour? ❤️</h1>
+    <div class="buttons">
+        <button id="yes-btn">YES ❤️</button>
+        <button id="no-btn">NO</button>
+    </div>
+    <canvas id="confetti"></canvas>
+    <div id="proposal-result"></div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
